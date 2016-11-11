@@ -3,7 +3,7 @@
 
 An asynchronous implementations of delegate command and other base common classes for WPF.
 
-Its not a framework for creating asynchronous applications. This library was created to be small, without any dependencies, and provide only essentials features for quick development of asynchronous UI.
+Its not a framework for creating asynchronous applications. This library was created to be small, without any dependencies, and provide only essentials features for quick development of asynchronous UI in WPF.
 
 ***
 
