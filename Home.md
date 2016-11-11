@@ -1,20 +1,24 @@
 # WPF Async Pack
-An async implementations of delegate command and other base common classes for WPF.
+**_The updating of the current documentation to version 1.4.0 is in progress._**
 
-[![NuGet version](https://badge.fury.io/nu/WpfAsyncPack.svg)](https://badge.fury.io/nu/WpfAsyncPack)
-[![Build status](https://ci.appveyor.com/api/projects/status/03gk0y53ccsa4aqq?svg=true)](https://ci.appveyor.com/project/kirmir/wpfasyncpack)
+An asynchronous implementations of delegate command and other base common classes for WPF.
 
-The idea of ```AsyncCommand``` implementation is based on the [articles](https://msdn.microsoft.com/en-us/magazine/dn630647.aspx) of Stephen Cleary's [blog](http://blog.stephencleary.com/) about async MVVM patterns.
+Its not a framework for creating asynchronous applications. This library was created to be small, without any dependencies, and provide only essentials features for quick development of asynchronous UI.
 
-# Installation
+The following classes are available:
 
-Th package is available through the NuGet by running the command
+1. ```AsyncCommand``` - asynchronous delegate command with convenient bindable properties.
+1. ```ProgressiveAsyncCommand``` - an extended version of ```AsyncCommand``` that provides a possibility to report progress.
+1. ```AsyncBindableBase``` - a base class that provides everything usually needed in objects that are bound to the UI.
+1. ```BoolToVisibilityConverter``` - a flexible converter from ```bool``` to ```Visibility``` that is needed to bind commands.
 
-```
-PM> Install-Package WpfAsyncPack
-```
+A quick demo what is possible to do:
 
-# Usage
+
+
+***
+
+
 
 ## Base view model
 
