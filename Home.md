@@ -7,6 +7,14 @@ Its not a framework for creating asynchronous applications. This library was cre
 
 ***
 
+Th package is available through the NuGet by running the command
+
+```
+PM> Install-Package WpfAsyncPack
+```
+
+***
+
 The following classes are available:
 
 1. ```AsyncCommand``` - asynchronous delegate command with convenient bindable properties.
